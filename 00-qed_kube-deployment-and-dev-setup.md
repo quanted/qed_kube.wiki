@@ -67,5 +67,6 @@ If the kubectl command are run manually, the order for the volumes and services 
 
 ###### Additional Requirements
 SSL Certs - To properly stand up the qed_nginx deployment, and be able to access the qed_kube stack, certs will need to exist in the mounted volume path in the qed_nginx deployment yml. Attempting to create the resource will succeed, but the logs will show that startup failed due to missing certs that are required in the nginx.config.
+
 Django-Secrets - Django is started the same way as a production deploy, so requires the django secrets files that are not included in the github repo.
 
